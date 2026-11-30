@@ -10,7 +10,7 @@ Slotted helps you plan your Cornell classes with backups, pings you when a full 
 
 Click the link above to see the tool in action. This demo opens right in your browser without an installation.
 
-## Get the Chrome extension
+## Chrome extension
 
 **[Download slotted-extension.zip](https://github.com/makikostrav/Slotted/raw/main/slotted-extension.zip)**
 
